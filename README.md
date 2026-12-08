@@ -21,7 +21,7 @@
 </div>
 
 ## 📫 How to reach me
-- 📱 Telegram: @MrDrBoroda
+- 📱 Telegram: @MrBorodaX
 - 📫 Gmail: anatoliy.borodavko.v@gmail.com
 <!--
 **download-bit/download-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
